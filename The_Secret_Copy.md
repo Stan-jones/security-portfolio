@@ -1,4 +1,4 @@
-# Lab 6: Following the Secret
+# Following the Secret
 
 > **Type:** On-call ticket (data-and-secrets trace)
 > **Access:** Reader, plus Key Vault Secrets User on one vault
