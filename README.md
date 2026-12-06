@@ -15,7 +15,7 @@ Contact: Message on LinkedIn for email · https://www.linkedin.com/in/kyle-stanj
 | 3 | Privilege Audit | RBAC and least privilege | [Write-up](https://github.com/Stan-jones/security-portfolio/blob/main/The_Audit.md)  |
 | 4 | Spin Up and Lock Down | Compute attack surface | [Write-up](https://github.com/Stan-jones/security-portfolio/blob/main/FunDay_Friday.md) |
 | 5 | Network the Operative | Network segmentation | [Write-up](https://github.com/Stan-jones/security-portfolio/blob/main/Ticket_and_Trace.md) |
-| 6 | Bucket Looting | Storage exposure hunting | coming, week 6 |
+| 6 | Bucket Looting | Storage exposure hunting | [Write-up](https://github.com/Stan-jones/security-portfolio/blob/main/The_Secret_Copy.md) |
 | 7 | Find the Anomaly | Log analysis and KQL | coming, week 7 |
 | 8 | Hunt the Threat | SIEM operations (Sentinel) | coming, week 8 |
 | 9 | Score the Tenant | Cloud security posture | coming, week 9 |
