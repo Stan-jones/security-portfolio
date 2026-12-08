@@ -4,6 +4,16 @@
 > **Access:** Reader, plus Key Vault Secrets User on one vault
 ---
 
+<details>
+<summary>The lesson learned</summary>
+
+**Hardening applies to every place the data lives, not just the one you checked.** Every control on the primary account was correct, 
+and none of it mattered because a forgotten copy sat next to it with no protection. Attackers don't fight the hardened path.. 
+They look for the copy you forgot. 
+
+</details>
+---
+
 ## The Ticket
 
 A developer asked how their app reaches customer data. Their service reads a connection string from Key Vault, but they had never traced where it leads. 
@@ -75,14 +85,6 @@ put an export in a public container, and then forgot about it. The test ended, b
 
 ---
 
-## The Lesson
-
-**Hardening applies to every place the data lives, not just the one you checked.** Every control on the primary account was correct, 
-and none of it mattered because a forgotten copy sat next to it with no protection. Attackers don't fight the hardened path.. 
-They look for the copy you forgot. 
-
-
----
 
 ## What I Would Recommend
 
