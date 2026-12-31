@@ -17,6 +17,6 @@ Contact: Message on LinkedIn for email · https://www.linkedin.com/in/kyle-stanj
 | 5 | Network the Operative | Network segmentation | [Write-up](https://github.com/Stan-jones/security-portfolio/blob/main/Ticket_and_Trace.md) |
 | 6 | Bucket Looting | Storage exposure hunting | [Write-up](https://github.com/Stan-jones/security-portfolio/blob/main/The_Secret_Copy.md) |
 | 7 | Find the Anomaly | Log analysis and KQL | [Write-up](https://github.com/Stan-jones/security-portfolio/blob/main/Anomaly.md) |
-| 8 | Hunt the Threat | SIEM operations (Sentinel) | coming, week 8 |
+| 8 | Hunt the Threat | SIEM operations (Sentinel) | [Write-up](https://github.com/Stan-jones/security-portfolio/blob/main/The_Hunt.md) |
 | 9 | Score the Tenant | Cloud security posture | coming, week 9 |
 | 10 | The Breach (capstone) | Full incident investigation | coming, week 10 |
